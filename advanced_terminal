@@ -1,0 +1,19 @@
+#!/bin/sh
+# Author: JJ Posti <techtimejourney.net>
+# Resolve source, installed, and symlinked launchers without changing cwd.
+terminal_path=$(readlink -f -- "$0") || exit 1
+terminal_dir=${terminal_path%/*}
+terminal_entry=$terminal_dir/advanced_terminal.py
+if [ ! -f "$terminal_entry" ]; then
+    terminal_entry=$terminal_dir/../share/advanced-terminal/advanced_terminal.py
+fi
+if [ ! -f "$terminal_entry" ]; then
+    printf '%s\n' 'Cannot find advanced_terminal.py. Keep the source files together or reinstall Advanced Terminal.' >&2
+    exit 1
+fi
+if ! command -v python3 >/dev/null 2>&1; then
+    printf '%s\n' 'Advanced Terminal requires Python 3.10 or newer and PyQt6. Install python3 and retry.' >&2
+    exit 127
+fi
+# -B affects this interpreter, leaving the interactive shell's environment alone.
+exec python3 -B "$terminal_entry" "$@"

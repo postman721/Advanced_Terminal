@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Advanced Terminal
+GenericName=Terminal Emulator
+Comment=Monochrome terminal and text editor for a Wayland desktop
+Exec=advanced_terminal
+TryExec=advanced_terminal
+Icon=advanced-terminal
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=terminal;shell;bash;console;wayland;
+StartupNotify=false
+X-Author=JJ Posti <techtimejourney.net>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Advanced Terminal</title>
+  <desc>White terminal prompt on black. Author: JJ Posti &lt;techtimejourney.net&gt;. Apache-2.0; see LICENSE.</desc>
+  <rect x="3" y="8" width="58" height="48" rx="7" fill="#000" stroke="#fff" stroke-width="2"/>
+  <path d="M4 21H60" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M11 15H15M21 15H25M31 15H35" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 29L26 37L16 45M34 45H47" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <title>Close tab</title>
+  <desc>Author: JJ Posti &lt;techtimejourney.net&gt;. Apache-2.0; see LICENSE.</desc>
+  <path d="M4 4L12 12M12 4L4 12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+</svg>

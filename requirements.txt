@@ -1,0 +1,5 @@
+# Python dependencies for local installation and regression tests.
+# Pin PyQt6 and its bundled Qt libraries together for a consistent environment.
+PyQt6==6.12.1
+PyQt6-Qt6==6.12.1
+PyQt6-sip==13.13.1
