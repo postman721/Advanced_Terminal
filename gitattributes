@@ -1,0 +1,13 @@
+* text=auto
+advanced_terminal text eol=lf
+Makefile text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.desktop text eol=lf
+*.svg text eol=lf
+*.png binary
+*.gz binary
